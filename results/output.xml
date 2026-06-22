@@ -1,0 +1,627 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0.1 (Python 3.13.14 on win32)" generated="2026-06-22T10:12:48.113196" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="D:\01_CongNgheThongTin\08_HocKy8\DACNPM\qa-automation\tests">
+<suite id="s1-s1" name="01 HomePage" source="D:\01_CongNgheThongTin\08_HocKy8\DACNPM\qa-automation\tests\01_HomePage.robot">
+<kw name="Open Browser" owner="CommonKeywords" type="SETUP">
+<msg time="2026-06-22T10:12:48.341307" level="INFO">====== WebDriver manager ======</msg>
+<msg time="2026-06-22T10:12:48.837771" level="INFO">Driver [C:\Users\Admin\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version</msg>
+<doc>Open browser and navigate to application</doc>
+<status status="PASS" start="2026-06-22T10:12:48.341004" elapsed="1.566882"/>
+</kw>
+<test id="s1-s1-t1" name="User Should See Home Page" line="9">
+<kw name="Navigate To Home" owner="CommonKeywords">
+<doc>Navigate to home page</doc>
+<status status="PASS" start="2026-06-22T10:12:49.909528" elapsed="0.678773"/>
+</kw>
+<kw name="Home Page Should Be Loaded" owner="CommonKeywords">
+<doc>Verify home page is loaded</doc>
+<status status="PASS" start="2026-06-22T10:12:50.588776" elapsed="0.024580"/>
+</kw>
+<kw name="Page Title Should Be" owner="CommonKeywords">
+<msg time="2026-06-22T10:12:50.617621" level="FAIL">Expected title 'BTaskee' not found in 'Trang chủ'</msg>
+<arg>BTaskee</arg>
+<doc>Verify page title</doc>
+<status status="FAIL" start="2026-06-22T10:12:50.613732" elapsed="0.004570">Expected title 'BTaskee' not found in 'Trang chủ'</status>
+</kw>
+<doc>Verify home page is loaded with correct elements</doc>
+<tag>home</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:12:49.908327" elapsed="0.710298">Expected title 'BTaskee' not found in 'Trang chủ'</status>
+</test>
+<test id="s1-s1-t2" name="User Should See Logo On Home Page" line="16">
+<kw name="Navigate To Home" owner="CommonKeywords">
+<doc>Navigate to home page</doc>
+<status status="PASS" start="2026-06-22T10:12:50.619622" elapsed="0.260939"/>
+</kw>
+<kw name="Home Page Should Be Loaded" owner="CommonKeywords">
+<doc>Verify home page is loaded</doc>
+<status status="PASS" start="2026-06-22T10:12:50.881776" elapsed="0.066112"/>
+</kw>
+<doc>Verify header logo is visible</doc>
+<tag>home</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2026-06-22T10:12:50.619262" elapsed="0.329070"/>
+</test>
+<test id="s1-s1-t3" name="User Should See Services On Home Page" line="22">
+<kw name="Navigate To Home" owner="CommonKeywords">
+<doc>Navigate to home page</doc>
+<status status="PASS" start="2026-06-22T10:12:50.950421" elapsed="0.433319"/>
+</kw>
+<kw name="Home Page Should Be Loaded" owner="CommonKeywords">
+<doc>Verify home page is loaded</doc>
+<status status="PASS" start="2026-06-22T10:12:51.385711" elapsed="0.064243"/>
+</kw>
+<kw name="Scroll To Bottom" owner="CommonKeywords">
+<doc>Scroll to bottom of page</doc>
+<status status="PASS" start="2026-06-22T10:12:51.450401" elapsed="0.029677"/>
+</kw>
+<doc>Verify services are displayed on home page</doc>
+<tag>home</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2026-06-22T10:12:50.949263" elapsed="0.532001"/>
+</test>
+<test id="s1-s1-t4" name="User Should See Footer On Home Page" line="29">
+<kw name="Navigate To Home" owner="CommonKeywords">
+<doc>Navigate to home page</doc>
+<status status="PASS" start="2026-06-22T10:12:51.485885" elapsed="0.278901"/>
+</kw>
+<kw name="Home Page Should Be Loaded" owner="CommonKeywords">
+<doc>Verify home page is loaded</doc>
+<status status="PASS" start="2026-06-22T10:12:51.765664" elapsed="0.065967"/>
+</kw>
+<kw name="Scroll To Bottom" owner="CommonKeywords">
+<doc>Scroll to bottom of page</doc>
+<status status="PASS" start="2026-06-22T10:12:51.832651" elapsed="0.026646"/>
+</kw>
+<doc>Verify footer is visible</doc>
+<tag>home</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2026-06-22T10:12:51.483628" elapsed="0.376380"/>
+</test>
+<test id="s1-s1-t5" name="User Can Click Login Button" line="36">
+<kw name="Navigate To Home" owner="CommonKeywords">
+<doc>Navigate to home page</doc>
+<status status="PASS" start="2026-06-22T10:12:51.861788" elapsed="0.269832"/>
+</kw>
+<kw name="Home Page Should Be Loaded" owner="CommonKeywords">
+<doc>Verify home page is loaded</doc>
+<status status="PASS" start="2026-06-22T10:12:52.131990" elapsed="0.080780"/>
+</kw>
+<doc>User can navigate to login page from home</doc>
+<tag>navigation</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2026-06-22T10:12:51.860743" elapsed="0.352822"/>
+</test>
+<test id="s1-s1-t6" name="User Can Navigate To About Page" line="42">
+<kw name="Navigate To Home" owner="CommonKeywords">
+<doc>Navigate to home page</doc>
+<status status="PASS" start="2026-06-22T10:12:52.217234" elapsed="0.351343"/>
+</kw>
+<kw name="Home Page Should Be Loaded" owner="CommonKeywords">
+<doc>Verify home page is loaded</doc>
+<status status="PASS" start="2026-06-22T10:12:52.569426" elapsed="0.051594"/>
+</kw>
+<doc>User can navigate to about page</doc>
+<tag>navigation</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2026-06-22T10:12:52.215124" elapsed="0.406269"/>
+</test>
+<kw name="Close Browser" owner="CommonKeywords" type="TEARDOWN">
+<doc>Close browser</doc>
+<status status="PASS" start="2026-06-22T10:12:52.624433" elapsed="2.278830"/>
+</kw>
+<doc>Home Page Tests</doc>
+<status status="FAIL" start="2026-06-22T10:12:48.140242" elapsed="6.763229"/>
+</suite>
+<suite id="s1-s2" name="02 LoginPage" source="D:\01_CongNgheThongTin\08_HocKy8\DACNPM\qa-automation\tests\02_LoginPage.robot">
+<kw name="Open Browser" owner="CommonKeywords" type="SETUP">
+<msg time="2026-06-22T10:12:54.911704" level="INFO">====== WebDriver manager ======</msg>
+<msg time="2026-06-22T10:12:55.336197" level="INFO">Driver [C:\Users\Admin\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win64/chromedriver.exe] found in cache by browser version</msg>
+<doc>Open browser and navigate to application</doc>
+<status status="PASS" start="2026-06-22T10:12:54.911463" elapsed="5.595948"/>
+</kw>
+<test id="s1-s2-t1" name="Login Page Should Be Loaded" line="9">
+<kw name="Navigate To Login" owner="CommonKeywords">
+<doc>Navigate to login page</doc>
+<status status="PASS" start="2026-06-22T10:13:00.509377" elapsed="0.387774"/>
+</kw>
+<kw name="Login Page Should Be Loaded" owner="CommonKeywords">
+<msg time="2026-06-22T10:13:06.462717" level="FAIL">Login page is not loaded</msg>
+<doc>Verify login page is loaded</doc>
+<status status="FAIL" start="2026-06-22T10:13:00.897456" elapsed="5.566040">Login page is not loaded</status>
+</kw>
+<doc>Verify login page loads successfully</doc>
+<tag>login</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:00.507808" elapsed="5.956282">Login page is not loaded</status>
+</test>
+<test id="s1-s2-t2" name="User Can Enter Email" line="15">
+<kw name="Navigate To Login" owner="CommonKeywords">
+<doc>Navigate to login page</doc>
+<status status="PASS" start="2026-06-22T10:13:06.465763" elapsed="0.225434"/>
+</kw>
+<kw name="Login Page Should Be Loaded" owner="CommonKeywords">
+<msg time="2026-06-22T10:13:10.388442" level="FAIL">Login page is not loaded</msg>
+<doc>Verify login page is loaded</doc>
+<status status="FAIL" start="2026-06-22T10:13:06.691641" elapsed="3.697316">Login page is not loaded</status>
+</kw>
+<doc>User can input email in login form</doc>
+<tag>login</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:06.465097" elapsed="3.924565">Login page is not loaded</status>
+</test>
+<test id="s1-s2-t3" name="User Can Enter Password" line="21">
+<kw name="Navigate To Login" owner="CommonKeywords">
+<msg time="2026-06-22T10:13:10.537065" level="FAIL">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</msg>
+<doc>Navigate to login page</doc>
+<status status="FAIL" start="2026-06-22T10:13:10.391460" elapsed="0.151201">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</status>
+</kw>
+<kw name="Login Page Should Be Loaded" owner="CommonKeywords">
+<doc>Verify login page is loaded</doc>
+<status status="NOT RUN" start="2026-06-22T10:13:10.543133" elapsed="0.000028"/>
+</kw>
+<doc>User can input password in login form</doc>
+<tag>login</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:10.390826" elapsed="0.152712">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</status>
+</test>
+<test id="s1-s2-t4" name="User Can Click Login Button" line="27">
+<kw name="Navigate To Login" owner="CommonKeywords">
+<msg time="2026-06-22T10:13:10.545680" level="FAIL">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</msg>
+<doc>Navigate to login page</doc>
+<status status="FAIL" start="2026-06-22T10:13:10.544420" elapsed="0.002478">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</status>
+</kw>
+<kw name="Login Page Should Be Loaded" owner="CommonKeywords">
+<doc>Verify login page is loaded</doc>
+<status status="NOT RUN" start="2026-06-22T10:13:10.547488" elapsed="0.000027"/>
+</kw>
+<doc>Login button is clickable</doc>
+<tag>login</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:10.544108" elapsed="0.003751">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</status>
+</test>
+<test id="s1-s2-t5" name="User Can Register From Login Page" line="33">
+<kw name="Navigate To Login" owner="CommonKeywords">
+<msg time="2026-06-22T10:13:10.550397" level="FAIL">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</msg>
+<doc>Navigate to login page</doc>
+<status status="FAIL" start="2026-06-22T10:13:10.549028" elapsed="0.002516">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</status>
+</kw>
+<kw name="Login Page Should Be Loaded" owner="CommonKeywords">
+<doc>Verify login page is loaded</doc>
+<status status="NOT RUN" start="2026-06-22T10:13:10.552628" elapsed="0.000050"/>
+</kw>
+<doc>User can navigate to register from login page</doc>
+<tag>login</tag>
+<tag>navigation</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:10.548585" elapsed="0.004599">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</status>
+</test>
+<test id="s1-s2-t6" name="Login With Invalid Credentials Should Show Error" line="39">
+<kw name="Navigate To Login" owner="CommonKeywords">
+<msg time="2026-06-22T10:13:10.557448" level="FAIL">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</msg>
+<doc>Navigate to login page</doc>
+<status status="FAIL" start="2026-06-22T10:13:10.555241" elapsed="0.004422">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</status>
+</kw>
+<kw name="Login Page Should Be Loaded" owner="CommonKeywords">
+<doc>Verify login page is loaded</doc>
+<status status="NOT RUN" start="2026-06-22T10:13:10.560277" elapsed="0.000087"/>
+</kw>
+<kw name="Login With Credentials" owner="CommonKeywords">
+<arg>invalid@test.com</arg>
+<arg>WrongPassword123</arg>
+<doc>Login with email and password</doc>
+<status status="NOT RUN" start="2026-06-22T10:13:10.561122" elapsed="0.000060"/>
+</kw>
+<kw name="Wait For Seconds" owner="CommonKeywords">
+<arg>2</arg>
+<doc>Wait for specified seconds</doc>
+<status status="NOT RUN" start="2026-06-22T10:13:10.561905" elapsed="0.000044"/>
+</kw>
+<doc>Invalid login should show error message</doc>
+<tag>login</tag>
+<tag>negative</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:10.554380" elapsed="0.008351">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</status>
+</test>
+<test id="s1-s2-t7" name="Login With Valid Credentials Should Be Successful" line="47">
+<kw name="Navigate To Login" owner="CommonKeywords">
+<msg time="2026-06-22T10:13:10.566121" level="FAIL">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</msg>
+<doc>Navigate to login page</doc>
+<status status="FAIL" start="2026-06-22T10:13:10.564195" elapsed="0.003589">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</status>
+</kw>
+<kw name="Login Page Should Be Loaded" owner="CommonKeywords">
+<doc>Verify login page is loaded</doc>
+<status status="NOT RUN" start="2026-06-22T10:13:10.568656" elapsed="0.000043"/>
+</kw>
+<kw name="Login With Credentials" owner="CommonKeywords">
+<arg>admin@example.com</arg>
+<arg>Admin@123</arg>
+<doc>Login with email and password</doc>
+<status status="NOT RUN" start="2026-06-22T10:13:10.572006" elapsed="0.000053"/>
+</kw>
+<kw name="Wait For Seconds" owner="CommonKeywords">
+<arg>3</arg>
+<doc>Wait for specified seconds</doc>
+<status status="NOT RUN" start="2026-06-22T10:13:10.572897" elapsed="0.000048"/>
+</kw>
+<doc>Valid login should redirect to dashboard</doc>
+<tag>login</tag>
+<tag>positive</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:10.563611" elapsed="0.010870">InvalidSessionIdException: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6f5fb3fa5+14925]
+	chromedriver!GetHandleVerifier [0x7ff6f5fb4000+14980]
+	chromedriver!(No symbol) [0x7ff6f5af7726]
+	chromedriver!(No symbol) [0x7ff6f5b43083]
+	chromedriver!(No symbol) [0x7ff6f5b7a2d2]
+	chromedriver!(No symbol) [0x7ff6f5b740d2]
+	chromedriver!(No symbol) [0x7ff6f5b73892]
+	chromedriver!(No symbol) [0x7ff6f5ac03e5]
+	chromedriver!GetHandleVerifier [0x7ff6f6597591+5f7f11]
+	chromedriver!GetHandleVerifier [0x7ff6f6591902+5f2282]
+	chromedriver!GetHandleVerifier [0x7ff6f65b7115+617a95]
+	chromedriver!GetHandleVerifier [0x7ff6f5fd1dce+3274e]
+	chromedriver!GetHandleVerifier [0x7ff6f5fda82c+3b1ac]
+	chromedriver!(No symbol) [0x7ff6f5abf188]
+	chromedriver!GetHandleVerifier [0x7ff6f6767b58+7c84d8]
+	KERNEL32!BaseThreadInitThunk [0x7ffa326be957+17]
+	ntdll!RtlUserThreadStart [0x7ffa33807c1c+2c]
+</status>
+</test>
+<kw name="Close Browser" owner="CommonKeywords" type="TEARDOWN">
+<doc>Close browser</doc>
+<status status="PASS" start="2026-06-22T10:13:10.577104" elapsed="2.018357"/>
+</kw>
+<doc>Login Functionality Tests</doc>
+<status status="FAIL" start="2026-06-22T10:12:54.906766" elapsed="17.688841"/>
+</suite>
+<suite id="s1-s3" name="03 BookingPage" source="D:\01_CongNgheThongTin\08_HocKy8\DACNPM\qa-automation\tests\03_BookingPage.robot">
+<kw name="Open Browser" owner="CommonKeywords" type="SETUP">
+<msg time="2026-06-22T10:13:12.603777" level="INFO">====== WebDriver manager ======</msg>
+<doc>Open browser and navigate to application</doc>
+<status status="FAIL" start="2026-06-22T10:13:12.603470" elapsed="0.122509">Execution terminated by signal</status>
+</kw>
+<test id="s1-s3-t1" name="Booking Page Should Be Loaded" line="21">
+<doc>Verify booking page loads successfully</doc>
+<tag>booking</tag>
+<tag>robot:exit</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:12.726204" elapsed="0.000810">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s3-t2" name="User Can Fill Booking Form" line="27">
+<doc>User can fill all fields in booking form</doc>
+<tag>booking</tag>
+<tag>robot:exit</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:12.728125" elapsed="0.000597">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s3-t3" name="User Can Select Service" line="33">
+<doc>User can select service from dropdown</doc>
+<tag>booking</tag>
+<tag>robot:exit</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:12.729853" elapsed="0.000578">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s3-t4" name="User Can Select Date" line="39">
+<doc>User can select booking date</doc>
+<tag>booking</tag>
+<tag>robot:exit</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:12.731453" elapsed="0.000574">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s3-t5" name="User Can Select Time" line="45">
+<doc>User can select booking time</doc>
+<tag>booking</tag>
+<tag>robot:exit</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:12.733053" elapsed="0.000483">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s3-t6" name="User Can Select Location" line="51">
+<doc>User can select province, district, ward</doc>
+<tag>booking</tag>
+<tag>robot:exit</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:12.734419" elapsed="0.000472">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s3-t7" name="User Can Submit Booking" line="57">
+<doc>User can submit booking form</doc>
+<tag>booking</tag>
+<tag>positive</tag>
+<tag>robot:exit</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:12.735694" elapsed="0.000376">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s3-t8" name="Empty Booking Form Should Show Validation Errors" line="65">
+<doc>Submitting empty form should show validation errors</doc>
+<tag>booking</tag>
+<tag>negative</tag>
+<tag>robot:exit</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:12.736647" elapsed="0.000393">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s3-t9" name="User Can Cancel Booking" line="71">
+<doc>User can cancel booking process</doc>
+<tag>booking</tag>
+<tag>robot:exit</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:12.737640" elapsed="0.000277">Test execution stopped due to a fatal error.</status>
+</test>
+<test id="s1-s3-t10" name="User Can Edit Booking Details" line="77">
+<doc>User can edit booking information before submission</doc>
+<tag>booking</tag>
+<tag>robot:exit</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T10:13:12.738453" elapsed="0.000292">Test execution stopped due to a fatal error.</status>
+</test>
+<kw name="Close Browser" owner="CommonKeywords" type="TEARDOWN">
+<errors>
+<msg time="2026-06-22T10:13:16.798471" level="ERROR">Execution stopped by user.</msg>
+</errors>
+</robot>
