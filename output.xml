@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0.1 (Python 3.13.14 on win32)" generated="2026-06-22T09:49:27.224627" rpa="false" schemaversion="5">
+<suite id="s1" name="01 HomePage" source="D:\01_CongNgheThongTin\08_HocKy8\DACNPM\qa-automation\tests\01_HomePage.robot">
+<kw name="Open Browser" owner="CommonKeywords" type="SETUP">
+<msg time="2026-06-22T09:49:27.443328" level="INFO">====== WebDriver manager ======</msg>
+<msg time="2026-06-22T09:49:28.456949" level="INFO">Get LATEST chromedriver version for google-chrome</msg>
+<msg time="2026-06-22T09:49:28.899653" level="INFO">Get LATEST chromedriver version for google-chrome</msg>
+<msg time="2026-06-22T09:49:29.297004" level="INFO">Driver [C:\Users\Admin\.wdm\drivers\chromedriver\win64\149.0.7827.155\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache</msg>
+<msg time="2026-06-22T09:49:29.298289" level="FAIL">OSError: [WinError 193] %1 is not a valid Win32 application</msg>
+<doc>Open browser and navigate to application</doc>
+<status status="FAIL" start="2026-06-22T09:49:27.443114" elapsed="1.858947">OSError: [WinError 193] %1 is not a valid Win32 application</status>
+</kw>
+<test id="s1-t1" name="User Should See Home Page" line="9">
+<doc>Verify home page is loaded with correct elements</doc>
+<tag>home</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T09:49:29.302247" elapsed="0.000538">Parent suite setup failed:
+OSError: [WinError 193] %1 is not a valid Win32 application</status>
+</test>
+<test id="s1-t2" name="User Should See Logo On Home Page" line="16">
+<doc>Verify header logo is visible</doc>
+<tag>home</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T09:49:29.303536" elapsed="0.000381">Parent suite setup failed:
+OSError: [WinError 193] %1 is not a valid Win32 application</status>
+</test>
+<test id="s1-t3" name="User Should See Services On Home Page" line="22">
+<doc>Verify services are displayed on home page</doc>
+<tag>home</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T09:49:29.304637" elapsed="0.000379">Parent suite setup failed:
+OSError: [WinError 193] %1 is not a valid Win32 application</status>
+</test>
+<test id="s1-t4" name="User Should See Footer On Home Page" line="29">
+<doc>Verify footer is visible</doc>
+<tag>home</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T09:49:29.305665" elapsed="0.000337">Parent suite setup failed:
+OSError: [WinError 193] %1 is not a valid Win32 application</status>
+</test>
+<test id="s1-t5" name="User Can Click Login Button" line="36">
+<doc>User can navigate to login page from home</doc>
+<tag>navigation</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T09:49:29.306553" elapsed="0.000341">Parent suite setup failed:
+OSError: [WinError 193] %1 is not a valid Win32 application</status>
+</test>
+<test id="s1-t6" name="User Can Navigate To About Page" line="42">
+<doc>User can navigate to about page</doc>
+<tag>navigation</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-06-22T09:49:29.307526" elapsed="0.000347">Parent suite setup failed:
+OSError: [WinError 193] %1 is not a valid Win32 application</status>
+</test>
+<kw name="Close Browser" owner="CommonKeywords" type="TEARDOWN">
+<doc>Close browser</doc>
+<status status="PASS" start="2026-06-22T09:49:29.308875" elapsed="0.000154"/>
+</kw>
+<doc>Home Page Tests</doc>
+<status status="FAIL" start="2026-06-22T09:49:27.226025" elapsed="2.083043">Suite setup failed:
+OSError: [WinError 193] %1 is not a valid Win32 application</status>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="6" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="4" skip="0">home</stat>
+<stat pass="0" fail="2" skip="0">navigation</stat>
+<stat pass="0" fail="6" skip="0">smoke</stat>
+</tag>
+<suite>
+<stat pass="0" fail="6" skip="0" id="s1" name="01 HomePage">01 HomePage</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
